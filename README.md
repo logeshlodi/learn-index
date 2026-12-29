@@ -94,6 +94,7 @@ New here? A good order is Java, Selenium, TestNG or JUnit, Cucumber, API testing
 | parallel runs | [JUnit](https://github.com/logeshlodi/learn-junit5/tree/HEAD/src/test/java/io/github/logeshlodi/junit5/lesson14_parallel), [TestNG](https://github.com/logeshlodi/learn-testng/blob/HEAD/src/test/java/io/github/logeshlodi/testng/basics/ThreadPoolSizeTimeoutTest.java) |
 | extensions and listeners | [JUnit](https://github.com/logeshlodi/learn-junit5/tree/HEAD/src/test/java/io/github/logeshlodi/junit5/lesson13_extensions), [TestNG](https://github.com/logeshlodi/learn-testng/blob/HEAD/src/test/java/io/github/logeshlodi/testng/basics/LoggingTestListener.java) |
 | mocks with Mockito | [lesson 16](https://github.com/logeshlodi/learn-junit5/tree/HEAD/src/test/java/io/github/logeshlodi/junit5/lesson16_mocking) |
+| mutation testing: would your tests notice a bug? | [lesson 25](https://github.com/logeshlodi/learn-junit5/tree/HEAD/src/test/java/io/github/logeshlodi/junit5/lesson25_mutation_testing), [guide](https://github.com/logeshlodi/learn-junit5/blob/HEAD/docs/mutation-testing.md) |
 | moving from JUnit 4 | [lesson 19](https://github.com/logeshlodi/learn-junit5/tree/HEAD/src/test/java/io/github/logeshlodi/junit5/lesson19_junit4_migration) |
 
 ## Cucumber and BDD
